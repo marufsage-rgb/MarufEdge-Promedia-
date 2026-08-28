@@ -1,0 +1,8 @@
+{
+  "name": "MarufEdge ProMedia",
+  "description": "Premium Digital Marketing Agency in Muscat, Oman. Transforming local businesses into digital landmarks with AI-powered marketing, 3D branding, and multilingual SEO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
